@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10131d">
+<title>KUCHIKI IA</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10131d;color:#f4f5fb;font:16px system-ui,sans-serif}
+header{padding:18px 18px 14px;background:#171c2b;border-bottom:1px solid #30384e;display:flex;align-items:center;gap:12px}
+.logo{width:44px;height:44px;border-radius:14px;background:linear-gradient(145deg,#dce6ff,#8aa4dc);color:#18233b;display:grid;place-items:center;font-weight:900;font-size:24px}
+h1{font-size:18px;margin:0;letter-spacing:1px}small{color:#aeb9d3}
+main{padding:20px;max-width:720px;margin:auto}.hero{padding:20px;border:1px solid #30384e;border-radius:20px;background:linear-gradient(145deg,#202a40,#151b2a)}
+.hero h2{margin:0 0 8px;font-size:22px}.hero p{color:#c1cbe0;line-height:1.5;margin:0}
+.panel{margin-top:18px;padding:18px;border:1px solid #30384e;border-radius:18px;background:#171c2b}
+label{display:block;font-size:13px;color:#b8c4df;margin:12px 0 7px}
+input,textarea{width:100%;padding:13px;border-radius:12px;border:1px solid #3b4661;background:#0f1420;color:white;font:inherit}
+button{border:0;border-radius:12px;padding:13px 16px;background:#9bb5ef;color:#111a2b;font-weight:700;font-size:15px;width:100%;margin-top:12px}
+.note{font-size:12px;color:#9eabc5;line-height:1.5}.status{margin-top:12px;color:#f2d28c;font-size:13px}
+</style></head>
+<body>
+<header><div class="logo">K</div><div><h1>KUCHIKI IA</h1><small>Assistente pessoal • Beta 0.1</small></div></header>
+<main>
+<section class="hero"><h2>Olá. Eu sou a Kuchiki IA.</h2><p>Seu espaço para conversar, estudar, programar e planejar jogos. Esta é a primeira versão instalável de interface.</p></section>
+<section class="panel">
+<h3>Conversa</h3>
+<label for="msg">Sua mensagem</label>
+<textarea id="msg" rows="4" placeholder="Escreva o que deseja fazer..."></textarea>
+<button onclick="demo()">Enviar mensagem</button>
+<div id="status" class="status">A conexão com o serviço de IA ainda não foi configurada.</div>
+</section>
+<section class="panel">
+<h3>Central de criação</h3>
+<p>Game Studio • Ideias de personagens • Missões • Mapas • Programação</p>
+<p class="note">Os módulos de geração serão conectados nas próximas versões.</p>
+</section>
+<section class="panel">
+<h3>Configuração de IA</h3>
+<p class="note">A chave da OpenAI não deve ser colocada diretamente neste aplicativo. A próxima etapa é configurar um backend privado para proteger sua chave.</p>
+</section>
+<p class="note">KUCHIKI IA Beta 0.1 — protótipo de interface. Ainda não envia mensagens para a OpenAI.</p>
+</main>
+<script>
+function demo(){
+ const v=document.getElementById('msg').value.trim();
+ const s=document.getElementById('status');
+ s.textContent=v ? 'Mensagem recebida pela interface. A integração com IA será ativada após configurar o backend seguro.' : 'Digite uma mensagem primeiro.';
+}
+</script>
+</body></html>
